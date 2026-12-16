@@ -1,0 +1,16 @@
+{
+	"name": "azureprojectv",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b4af5226-47b1-443a-8779-a66b485396d4",
+		"tenantId": "9f772dbf-bd07-4d9f-a83a-dade9f9afdec"
+	}
+}
